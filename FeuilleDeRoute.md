@@ -21,29 +21,29 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 <tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th><th>Itération</th></tr>
 <tr>
   <td>Créer séance de tir</td>
-  <td>fonctionnel</td>
-  <td>manque obligation de résultat</td>
+  <td>fort</td>
+  <td>critique</td>
   <td>3</td>
   <td>1</td>
 </tr>
 <tr>
   <td>Publier séance de tir</td>
-  <td>fonctionnel</td>
-  <td>manque obligation de résultat</td>
+  <td>fort</td>
+  <td>critique</td>
   <td>3</td>
   <td>1</td>
 </tr>
 <tr>
   <td>Consulter la liste de séances de tir publiées</td>
-  <td>fonctionnel</td>
-  <td>impossibilité d'inscription</td>
+  <td>fort</td>
+  <td>fort</td>
   <td>1</td>
   <td>1</td>
 </tr>
 <tr>
   <td>S'incrire à une séance de tir</td>
-  <td>fonctionnel</td>
-  <td>manque obligation de résultat</td>
+  <td>fort</td>
+  <td>critique</td>
   <td>1</td>
   <td>1</td>
 </tr>
@@ -56,36 +56,36 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 </tr>
 <tr>
   <td>Editer les documents préparatoires au tir</td>
-  <td>rapidité</td>
-  <td>chronophage</td>
+  <td>moyen</td>
+  <td>faible</td>
   <td>4</td>
   <td>2</td>
 </tr>
 <tr>
   <td>Renseigner résultats du tir</td>
-  <td>rapidité</td>
-  <td>chronophage</td>
+  <td>faible</td>
+  <td>faible</td>
   <td>3</td>
   <td>2</td>
 </tr>
 <tr>
   <td>Editer le PV de tir</td>
-  <td>rapidité</td>
-  <td>chronophage</td>
+  <td>faible</td>
+  <td>faible</td>
   <td>4</td>
   <td>2</td>
 </tr>
 <tr>
   <td>Se désinscrire d'une séance de tir</td>
-  <td>rapidité du fonctionnel</td>
-  <td>perte de rapidité</td>
+  <td>faible</td>
+  <td>faible</td>
   <td>1</td>
   <td>bonus</td>
 </tr>
 <tr>
   <td>Annuler une séance de tir</td>
-  <td>rapidité</td>
-  <td>chronophage</td>
+  <td>faible</td>
+  <td>faible</td>
   <td>2</td>
   <td>bonus</td>
 </tr>
