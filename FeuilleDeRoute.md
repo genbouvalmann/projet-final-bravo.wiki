@@ -4,5 +4,3 @@ Top 3
 -S'inscrire à une séance de tir
 
 
-
-qsdqsdqsdqsdsdqzqsd
