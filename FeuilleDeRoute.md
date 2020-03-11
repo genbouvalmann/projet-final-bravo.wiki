@@ -24,7 +24,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 <tr>
   <td>Créer séance de tir</td>
@@ -45,35 +45,35 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 <tr>
   <td>Editer les documents préparatoires au tir</td>
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 <tr>
   <td>Renseigner résultats du tir</td>
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 <tr>
   <td>Editer le PV de tir</td>
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 <tr>
   <td>Consulter la liste de séances de tir publiées</td>
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 <tr>
   <td>S'incrire à une séance de tir</td>
@@ -87,7 +87,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td></td>
+  <td>2</td>
 </tr>
 
 </table>
