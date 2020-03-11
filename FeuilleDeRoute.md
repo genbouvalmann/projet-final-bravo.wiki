@@ -21,8 +21,8 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 <tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th><th>Itération</th></tr>
 <tr>
   <td>Importer dates de disponibilité d'un pas de tir</td>
-  <td>rapidité du fonctionnel</td>
-  <td>chronophage</td>
+  <td>moyen</td>
+  <td>moyen</td>
   <td>2</td>
   <td>2</td>
 </tr>
@@ -45,7 +45,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>rapidité</td>
   <td>chronophage</td>
   <td>2</td>
-  <td>3</td>
+  <td>bonus</td>
 </tr>
 <tr>
   <td>Editer les documents préparatoires au tir</td>
@@ -87,7 +87,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>rapidité du fonctionnel</td>
   <td>perte de rapidité</td>
   <td>1</td>
-  <td>3</td>
+  <td>bonus</td>
 </tr>
 
 </table>
