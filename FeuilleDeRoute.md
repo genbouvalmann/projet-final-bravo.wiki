@@ -18,29 +18,76 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 **Tableau des engagements sur les résultats**
 
 <table>
-<tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th></tr>
+<tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th><th>Priorité</th></tr>
 <tr>
-  <td>test</td>
-  <td>pp</td>
-  <td>dfg</td>
-  <td>10</td>
+  <td>Importer dates de disponibilité d'un pas de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
 </tr>
 <tr>
-  <td>test</td>
-  <td>pp</td>
-  <td>dfg</td>
-  <td>10</td>
+  <td>Créer séance de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>1</td>
 </tr>
 <tr>
-  <td>test</td>
-  <td>pp</td>
-  <td>dfg</td>
-  <td>10</td>
+  <td>Publier séance de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2</td>
 </tr>
 <tr>
-  <td>test</td>
-  <td>pp</td>
-  <td>dfg</td>
-  <td>10</td>
+  <td>Annuler une séance de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
 </tr>
+<tr>
+  <td>Editer les documents préparatoires au tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>Renseigner résultats du tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>Editer le PV de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>Consulter la liste de séances de tir publiées</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>S'incrire à une séance de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>Se désinscrire d'une séance de tir</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+
 </table>
