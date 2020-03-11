@@ -1,2 +1,4 @@
 Top 3
-d
+-Créer séance de tir
+-Publier séance de tir
+-S'inscrire à une séance de tir
