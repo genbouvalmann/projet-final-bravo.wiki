@@ -76,6 +76,20 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>2</td>
 </tr>
 <tr>
+  <td>Consulter sa fiche (historique tir + aptitudes)</td>
+  <td>faible</td>
+  <td>faible</td>
+  <td>2</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>Notifier les inscrits 48h avant la séance</td>
+  <td>faible</td>
+  <td>faible</td>
+  <td>3</td>
+  <td>3</td>
+</tr>
+<tr>
   <td>Se désinscrire d'une séance de tir</td>
   <td>faible</td>
   <td>faible</td>
