@@ -18,7 +18,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 **Tableau des engagements sur les résultats**
 
 <table>
-<tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th><th>Priorité</th></tr>
+<tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th><th>Itération</th></tr>
 <tr>
   <td>Importer dates de disponibilité d'un pas de tir</td>
   <td></td>
@@ -38,7 +38,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td>2</td>
+  <td>1</td>
 </tr>
 <tr>
   <td>Annuler une séance de tir</td>
@@ -80,7 +80,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td>3</td>
+  <td>1</td>
 </tr>
 <tr>
   <td>Se désinscrire d'une séance de tir</td>
