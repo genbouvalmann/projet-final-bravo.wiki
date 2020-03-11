@@ -19,5 +19,28 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 
 <table>
 <tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th></tr>
-<tr><td>test</td>bb<td>pp</td><td>5</td></tr>
+<tr>
+  <td>test</td>
+  <td>pp</td>
+  <td>dfg</td>
+  <td>10</td>
+</tr>
+<tr>
+  <td>test</td>
+  <td>pp</td>
+  <td>dfg</td>
+  <td>10</td>
+</tr>
+<tr>
+  <td>test</td>
+  <td>pp</td>
+  <td>dfg</td>
+  <td>10</td>
+</tr>
+<tr>
+  <td>test</td>
+  <td>pp</td>
+  <td>dfg</td>
+  <td>10</td>
+</tr>
 </table>
