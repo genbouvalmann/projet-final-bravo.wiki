@@ -45,7 +45,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td>2</td>
+  <td>3</td>
 </tr>
 <tr>
   <td>Editer les documents préparatoires au tir</td>
@@ -87,7 +87,7 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td></td>
   <td></td>
   <td></td>
-  <td>2</td>
+  <td>3</td>
 </tr>
 
 </table>
