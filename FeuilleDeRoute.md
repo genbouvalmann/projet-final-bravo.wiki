@@ -1,6 +1,6 @@
 **Courte description du projet**
 
-Créer une application permettant de gérer les séances de tir.
+Créer une application permettant de gérer les séances de tir dans le but de diminuer le délai d'organisation au plus court.
 Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 
 ***
