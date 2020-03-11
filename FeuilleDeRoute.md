@@ -20,13 +20,6 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 <table>
 <tr><th>Fonctionnalité</th><th>Bénéfice</th><th>Préjudice</th><th>Complexité</th><th>Itération</th></tr>
 <tr>
-  <td>Importer dates de disponibilité d'un pas de tir</td>
-  <td>moyen</td>
-  <td>moyen</td>
-  <td>2</td>
-  <td>2</td>
-</tr>
-<tr>
   <td>Créer séance de tir</td>
   <td>fonctionnel</td>
   <td>manque obligation de résultat</td>
@@ -41,11 +34,25 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>1</td>
 </tr>
 <tr>
-  <td>Annuler une séance de tir</td>
-  <td>rapidité</td>
-  <td>chronophage</td>
+  <td>Consulter la liste de séances de tir publiées</td>
+  <td>fonctionnel</td>
+  <td>impossibilité d'inscription</td>
+  <td>1</td>
+  <td>1</td>
+</tr>
+<tr>
+  <td>S'incrire à une séance de tir</td>
+  <td>fonctionnel</td>
+  <td>manque obligation de résultat</td>
+  <td>1</td>
+  <td>1</td>
+</tr>
+<tr>
+  <td>Importer dates de disponibilité d'un pas de tir</td>
+  <td>moyen</td>
+  <td>moyen</td>
   <td>2</td>
-  <td>bonus</td>
+  <td>2</td>
 </tr>
 <tr>
   <td>Editer les documents préparatoires au tir</td>
@@ -69,25 +76,17 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>2</td>
 </tr>
 <tr>
-  <td>Consulter la liste de séances de tir publiées</td>
-  <td>fonctionnel</td>
-  <td>impossibilité d'inscription</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>S'incrire à une séance de tir</td>
-  <td>fonctionnel</td>
-  <td>manque obligation de résultat</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
   <td>Se désinscrire d'une séance de tir</td>
   <td>rapidité du fonctionnel</td>
   <td>perte de rapidité</td>
   <td>1</td>
   <td>bonus</td>
 </tr>
-
+<tr>
+  <td>Annuler une séance de tir</td>
+  <td>rapidité</td>
+  <td>chronophage</td>
+  <td>2</td>
+  <td>bonus</td>
+</tr>
 </table>
