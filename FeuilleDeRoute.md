@@ -62,18 +62,18 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>2</td>
 </tr>
 <tr>
-  <td>Renseigner résultats du tir</td>
-  <td>faible</td>
-  <td>faible</td>
-  <td>3</td>
-  <td>3</td>
-</tr>
-<tr>
   <td>Editer le PV de tir</td>
   <td>faible</td>
   <td>faible</td>
   <td>4</td>
   <td>2</td>
+</tr>
+<tr>
+  <td>Renseigner résultats du tir</td>
+  <td>faible</td>
+  <td>faible</td>
+  <td>3</td>
+  <td>3</td>
 </tr>
 <tr>
   <td>Consulter sa fiche (historique tir + aptitudes)</td>
