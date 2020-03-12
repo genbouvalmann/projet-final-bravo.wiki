@@ -104,6 +104,8 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
   <td>bonus</td>
 </tr>
 </table>
+
+**Tableau des technologies (à valider)**
 <table style="width: 1038px;">
 <tbody>
 <tr style="height: 43px;">
