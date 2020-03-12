@@ -63,7 +63,7 @@
 <td style="width: 259.35px; height: 83px;">&nbsp;utile pour la g&eacute;n&eacute;ration de fichier PDF et &agrave; fait ces preuves <br />lors des diff&eacute;rents TP</td>
 <td style="width: 161px; height: 83px;">&nbsp;Jakarta EE</td>
 <td style="width: 114px; height: 83px;">&nbsp;8</td>
-<td style="width: 536px; height: 83px;">&nbsp;Recommand&eacute; par les formateurs</td>
+<td style="width: 536px; height: 83px;">&nbsp;version étudié en classe, gain de temps lors de l'apprentissage</td>
 </tr>
 <tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;commons-collections4</td>
@@ -71,7 +71,7 @@
 <td style="width: 259.35px; height: 23px;">&nbsp;obligatoire pour le converter g&eacute;n&eacute;rique fournit par<br />&nbsp;les formateurs</td>
 <td style="width: 161px; height: 23px;">&nbsp;JDK</td>
 <td style="width: 114px; height: 23px;">&nbsp;11</td>
-<td style="width: 536px; height: 23px;">&nbsp;Recommand&eacute; par les formateurs</td>
+<td style="width: 536px; height: 23px;">&nbsp;version étudié en classe, gain de temps lors de l'apprentissage</td>
 </tr>
 <tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;log4j</td>
@@ -79,7 +79,7 @@
 <td style="width: 259.35px; height: 23px;">&nbsp;version la plus &agrave; jour, utile pour journaliser</td>
 <td style="width: 161px; height: 23px;">&nbsp;JVM</td>
 <td style="width: 114px; height: 23px;">&nbsp;11</td>
-<td style="width: 536px; height: 23px;">&nbsp;Recommand&eacute; par les formateurs</td>
+<td style="width: 536px; height: 23px;">&nbsp;version étudié en classe, gain de temps lors de l'apprentissage</td>
 </tr>
 <tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;junit jupiter api</td>
