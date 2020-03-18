@@ -82,6 +82,14 @@
 <td style="width: 536px; height: 23px;">&nbsp;version étudié en classe, gain de temps lors de l'apprentissage</td>
 </tr>
 <tr style="height: 23px;">
+<td style="width: 222px; height: 23px;">commons-logging</td>
+<td style="width: 160.65px; height: 23px;">&nbsp;1.2</td>
+<td style="width: 259.35px; height: 23px;">&nbsp;version la plus &agrave; jour, utile pour journaliser</td>
+<td style="width: 161px; height: 23px;">&nbsp;JVM</td>
+<td style="width: 114px; height: 23px;">&nbsp;11</td>
+<td style="width: 536px; height: 23px;">&nbsp;version étudié en classe, gain de temps lors de l'apprentissage</td>
+</tr>
+<tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;junit jupiter api</td>
 <td style="width: 160.65px; height: 23px;">&nbsp;5.6.0</td>
 <td style="width: 259.35px; height: 23px;">&nbsp;tests unitaires</td>
