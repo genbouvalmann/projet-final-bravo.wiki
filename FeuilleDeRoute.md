@@ -15,6 +15,10 @@ Elle gère trois rôles : Responsable tir, Directeur de tir, Militaire.
 
 ***
 
+le fichier de log est sur ../servers/payara-5.183/payara5/glassfish/domains/domain1/config/log/journal.log
+
+***
+
 **Tableau des engagements sur les résultats**
 
 <table>
