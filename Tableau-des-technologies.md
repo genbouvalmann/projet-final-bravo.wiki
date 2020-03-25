@@ -1,4 +1,4 @@
-**Tableau des technologies (à valider)**
+**Tableau des technologies**
 <table style="width: 1038px;">
 <tbody>
 <tr style="height: 43px;">
@@ -85,33 +85,33 @@
 <td style="width: 222px; height: 23px;">commons-logging</td>
 <td style="width: 160.65px; height: 23px;">&nbsp;1.2</td>
 <td style="width: 259.35px; height: 23px;">&nbsp;version la plus &agrave; jour, utile pour journaliser</td>
-<td style="width: 161px; height: 23px;">&nbsp;JVM</td>
-<td style="width: 114px; height: 23px;">&nbsp;11</td>
-<td style="width: 536px; height: 23px;">&nbsp;version étudié en classe, gain de temps lors de l'apprentissage</td>
+<td style="width: 161px; height: 23px;"></td>
+<td style="width: 114px; height: 23px;"></td>
+<td style="width: 536px; height: 23px;"></td>
 </tr>
 <tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;junit jupiter api</td>
 <td style="width: 160.65px; height: 23px;">&nbsp;5.6.0</td>
 <td style="width: 259.35px; height: 23px;">&nbsp;tests unitaires</td>
-<td style="width: 161px; height: 23px;">&nbsp;Payara Server</td>
-<td style="width: 114px; height: 23px;">&nbsp;5</td>
-<td style="width: 536px; height: 23px;">&nbsp;serveur d'application, maintien &agrave; jour plus <br />fr&eacute;quent que glassfish</td>
+<td style="width: 161px; height: 23px;"></td>
+<td style="width: 114px; height: 23px;"></td>
+<td style="width: 536px; height: 23px;"></td>
 </tr>
 <tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;rewrite-config-prettyfaces</td>
 <td style="width: 160.65px; height: 23px;">&nbsp;3.4.4.Final</td>
 <td style="width: 259.35px; height: 23px;">&nbsp;réécriture d'url</td>
-<td style="width: 161px; height: 23px;">&nbsp;Payara Server</td>
-<td style="width: 114px; height: 23px;">&nbsp;5</td>
-<td style="width: 536px; height: 23px;">&nbsp;serveur d'application, maintien &agrave; jour plus <br />fr&eacute;quent que glassfish</td>
+<td style="width: 161px; height: 23px;"></td>
+<td style="width: 114px; height: 23px;"></td>
+<td style="width: 536px; height: 23px;"></td>
 </tr>
 <tr style="height: 23px;">
 <td style="width: 222px; height: 23px;">&nbsp;rewrite-servlet</td>
 <td style="width: 160.65px; height: 23px;">&nbsp;3.4.4.Final</td>
 <td style="width: 259.35px; height: 23px;">&nbsp;réécriture d'url</td>
-<td style="width: 161px; height: 23px;">&nbsp;Payara Server</td>
-<td style="width: 114px; height: 23px;">&nbsp;5</td>
-<td style="width: 536px; height: 23px;">&nbsp;serveur d'application, maintien &agrave; jour plus <br />fr&eacute;quent que glassfish</td>
+<td style="width: 161px; height: 23px;"></td>
+<td style="width: 114px; height: 23px;"></td>
+<td style="width: 536px; height: 23px;"></td>
 </tr>
 </tbody>
 </table>
