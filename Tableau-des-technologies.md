@@ -97,5 +97,21 @@
 <td style="width: 114px; height: 23px;">&nbsp;5</td>
 <td style="width: 536px; height: 23px;">&nbsp;serveur d'application, maintien &agrave; jour plus <br />fr&eacute;quent que glassfish</td>
 </tr>
+<tr style="height: 23px;">
+<td style="width: 222px; height: 23px;">&nbsp;rewrite-config-prettyfaces</td>
+<td style="width: 160.65px; height: 23px;">&nbsp;3.4.4.Final</td>
+<td style="width: 259.35px; height: 23px;">&nbsp;réécriture d'url</td>
+<td style="width: 161px; height: 23px;">&nbsp;Payara Server</td>
+<td style="width: 114px; height: 23px;">&nbsp;5</td>
+<td style="width: 536px; height: 23px;">&nbsp;serveur d'application, maintien &agrave; jour plus <br />fr&eacute;quent que glassfish</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 222px; height: 23px;">&nbsp;rewrite-servlet</td>
+<td style="width: 160.65px; height: 23px;">&nbsp;3.4.4.Final</td>
+<td style="width: 259.35px; height: 23px;">&nbsp;réécriture d'url</td>
+<td style="width: 161px; height: 23px;">&nbsp;Payara Server</td>
+<td style="width: 114px; height: 23px;">&nbsp;5</td>
+<td style="width: 536px; height: 23px;">&nbsp;serveur d'application, maintien &agrave; jour plus <br />fr&eacute;quent que glassfish</td>
+</tr>
 </tbody>
 </table>
